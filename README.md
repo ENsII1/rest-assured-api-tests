@@ -1,5 +1,7 @@
 # REST Assured API Regression Tests
 
+[![API regression tests](https://github.com/ENsII1/rest-assured-api-tests/actions/workflows/api-tests.yml/badge.svg)](https://github.com/ENsII1/rest-assured-api-tests/actions/workflows/api-tests.yml)
+
 Bu proje, **Yazılım Test Mühendisliği** dersi proje ödevi kapsamında hazırlanmıştır.
 [JSONPlaceholder](https://jsonplaceholder.typicode.com) örnek REST servisi için
 **REST Assured + Java 21 + Maven + JUnit 5** ile yazılmış otomatik servis regresyon testlerini içerir.
